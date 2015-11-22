@@ -5,7 +5,7 @@ Dojo these networks: shots, snapchat, secret, medium, we heart it.
 
 In this project we want to investigate how the introduction of a new social networking virtual world, to analyze the nature of its activities and to understand them to survive and grow stronger in the competitive world of social networks, in order to provide the tools to new social networks through which they can realize their target - entry as a serious competitor to market applications social.
 
-2. Description of the problem
+<h1>Description of the problem
 
 Social apps market is flooded today and it is difficult to characterize the prospects of a new social application that succeed in penetrating this market.
 Also, lack of information about the nature and characteristics of the new application for entry to the market is, how to make an application to be successful and gain more and more users.
