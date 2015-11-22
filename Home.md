@@ -5,3 +5,5 @@ However, in recent years, there are quite a few new applications that are trying
 Dojo these networks: shots, snapchat, secret, medium, we heart it.
 
 In this project we want to investigate how the introduction of a new social networking virtual world, to analyze the nature of its activities and to understand them to survive and grow stronger in the competitive world of social networks, in order to provide the tools to new social networks through which they can realize their target - entry as a serious competitor to market applications social.
+
+## [Project extended description](https://github.com/flintisrael/Check-IT/wiki/Description)
