@@ -53,16 +53,16 @@ Problems in terms of software engineering
 The app is intended for user smartphones, and all HTTP running WEB site.
 The application user accessible directly all relevant information with ease and efficiency and also provides a social networking platform used in - Google Maps to allow effective use of the user.
 
-• Application of different instruments, showing the user's profile, shows him a map and allows adding and retrieving data.
-• a large database and dynamic, MYSQL database server.
-• an engine for running PHP WEB server (software will be written in the language of PHP).
-• Browser with JAVA-SCRIPT engine will offer customers various services.
+- Application of different instruments, showing the user's profile, shows him a map and allows adding and retrieving data.
+- a large database and dynamic, MYSQL database server.
+- an engine for running PHP WEB server (software will be written in the language of PHP).
+- Browser with JAVA-SCRIPT engine will offer customers various services.
 The system is based on the client side server side.
 Client side:
-• serve as the user interface for the end user.
-• send requests to the server.
-• adopt and knowledge to decipher the answers to the server side (JavaScript, CSS, HTML).
-• send data and network features that allow questioning
+- serve as the user interface for the end user.
+- send requests to the server.
+- adopt and knowledge to decipher the answers to the server side (JavaScript, CSS, HTML).
+- send data and network features that allow questioning
 Server Side:
 • hold the database - MYSQL)).
 • receives requests from the client.
