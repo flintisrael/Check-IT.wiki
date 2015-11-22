@@ -1,1 +1,1 @@
-![test](https://onedrive.live.com/redir?resid=6328184A10C10B8!139&authkey=!ABFnHdfbJ-h7Xyo&v=3&ithint=photo%2cPNG)
+![test](https://l6fvog.bn1304.livefilestore.com/y3p5v7YdQju3gqnEYqIYvJO0xO6WF-TtB3Dnwzga6nq7oU1Z4BZ_KKSTpD9voZJoZ9VCQyroFZLhDQcZtSSeqw0qXCdKiwDimrvw68iBoaYQvmtpYkpGxp091UU8FSdFUvnElZF-uztCbPBOk1rAHp3mw/basic%20diagram.PNG?psid=1)
