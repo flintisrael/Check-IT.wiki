@@ -1,3 +1,4 @@
+# Check-IT: Software Engineering Project
 Technological world that are currently experiencing particularly young people has increasingly become more influential for the general population, in this world of social networks occupy a considerable part of the growing and serves as a central communication tool in our lives.
 The vast majority of market share in existing social apps take up social applications such well-known veteran .Facebook, Twitter, Google+, LinkedIn
 However, in recent years, there are quite a few new applications that are trying to enter the social networking market with all kinds of different motifs that can attract an audience (eg extensive security, social video, dating, sharing photos, and more).
@@ -5,14 +6,14 @@ Dojo these networks: shots, snapchat, secret, medium, we heart it.
 
 In this project we want to investigate how the introduction of a new social networking virtual world, to analyze the nature of its activities and to understand them to survive and grow stronger in the competitive world of social networks, in order to provide the tools to new social networks through which they can realize their target - entry as a serious competitor to market applications social.
 
-<h1>Description of the problem
+### Description of the problem
 
 Social apps market is flooded today and it is difficult to characterize the prospects of a new social application that succeed in penetrating this market.
 Also, lack of information about the nature and characteristics of the new application for entry to the market is, how to make an application to be successful and gain more and more users.
 To answer this question we must investigate and understand the characteristics of social networking, how to join and form users increase user.
 Conclusions of research in this field will be able to regard marketing companies as a basis for building social applications.
 
-Requirements and characterization problem
+### Requirements and characterization problem
 Project requirements are divided into two parts: the programming aspect to the research aspect.
 software:
 Application should be set up to resemble a new social network that is built from scratch, this application will be the basis for research to be carried out in the second stage.
@@ -48,7 +49,7 @@ Problems in terms of software engineering
 2. Creating a social network within a very short time at a level that would allow an analysis of the data back.
 3. determine the questions and the engineering tools for data analysis will be carried through.
 
-Use:
+##Use:
 The app is intended for user smartphones, and all HTTP running WEB site.
 The application user accessible directly all relevant information with ease and efficiency and also provides a social networking platform used in - Google Maps to allow effective use of the user.
 
