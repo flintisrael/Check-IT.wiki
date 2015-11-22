@@ -1,4 +1,4 @@
-# Check-IT: Software Engineering Project
+## Check-IT: Software Engineering Project
 Technological world that are currently experiencing particularly young people has increasingly become more influential for the general population, in this world of social networks occupy a considerable part of the growing and serves as a central communication tool in our lives.
 The vast majority of market share in existing social apps take up social applications such well-known veteran .Facebook, Twitter, Google+, LinkedIn
 However, in recent years, there are quite a few new applications that are trying to enter the social networking market with all kinds of different motifs that can attract an audience (eg extensive security, social video, dating, sharing photos, and more).
@@ -49,7 +49,7 @@ Problems in terms of software engineering
 - Creating a social network within a very short time at a level that would allow an analysis of the data back.
 - determine the questions and the engineering tools for data analysis will be carried through.
 
-##Use:
+### Application Use:
 The app is intended for user smartphones, and all HTTP running WEB site.
 The application user accessible directly all relevant information with ease and efficiency and also provides a social networking platform used in - Google Maps to allow effective use of the user.
 
