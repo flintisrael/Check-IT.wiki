@@ -38,16 +38,16 @@ The application will:
  
 research:
 Some research aspects No. needs:
-1. Data collection from the app - have to decide on what data will be collected from the application, how the collection will take place, whether it is necessary to add an application for collecting things.
-2. Analysis of the data by a central server systems - has to decide how to analyze the data, what will be the parameters, the operation will be carried out according to what and how.
-3. inferences, conclusions inclusion of all social networking applications and market penetration.
+- Data collection from the app - have to decide on what data will be collected from the application, how the collection will take place, whether it is necessary to add an application for collecting things.
+- Analysis of the data by a central server systems - has to decide how to analyze the data, what will be the parameters, the operation will be carried out according to what and how.
+- inferences, conclusions inclusion of all social networking applications and market penetration.
 The study to have a graphical formats make data analysis and conclusions.
 The study contains questions and definitions will be prepared in advance, according to these definitions conclusions will be drawn. Settings can vary according to need.
 
 Problems in terms of software engineering
-1. The software will need to be adapted to the requirements of the research to be relevant to the answer for the questions they will be analyzed conclusions.
-2. Creating a social network within a very short time at a level that would allow an analysis of the data back.
-3. determine the questions and the engineering tools for data analysis will be carried through.
+- The software will need to be adapted to the requirements of the research to be relevant to the answer for the questions they will be analyzed conclusions.
+- Creating a social network within a very short time at a level that would allow an analysis of the data back.
+- determine the questions and the engineering tools for data analysis will be carried through.
 
 ##Use:
 The app is intended for user smartphones, and all HTTP running WEB site.
@@ -64,14 +64,14 @@ Client side:
 - adopt and knowledge to decipher the answers to the server side (JavaScript, CSS, HTML).
 - send data and network features that allow questioning
 Server Side:
-• hold the database - MYSQL)).
-• receives requests from the client.
-• send responses to the client.
-• proactive information on the activities of the network members.
-• sending information to the server analysis.
+- hold the database - MYSQL)).
+- receives requests from the client.
+- send responses to the client.
+- proactive information on the activities of the network members.
+- sending information to the server analysis.
 Analysis server:
-• pull data from the server.
-• analyze the data according to pre-defined parameters.
-• perform output graphs and summary data.
+- pull data from the server.
+- analyze the data according to pre-defined parameters.
+- perform output graphs and summary data.
 Interfaces:
 GOOGLE MAPS API / OSM
