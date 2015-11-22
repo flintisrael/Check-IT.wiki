@@ -68,3 +68,5 @@ Analysis server:
 - perform output graphs and summary data.
 Interfaces:
 GOOGLE MAPS API / OSM
+
+### [Back to WIKI](https://github.com/flintisrael/Check-IT/wiki)
